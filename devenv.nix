@@ -15,4 +15,8 @@
   ];
 
   languages.lua.enable = true;
+
+  enterTest = ''
+    ./run_tests.sh
+  '';
 }
