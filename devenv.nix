@@ -7,6 +7,7 @@
 }:
 
 {
+  env.LUA_PATH = "${config.env.DEVENV_ROOT}/?.lua;${config.env.DEVENV_ROOT}/?;;";
   packages = with pkgs; [
     git
     luaPackages.luaunit
